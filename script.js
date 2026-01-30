@@ -1,4 +1,5 @@
     const btnPrev = document.querySelector('.prev');
+    const btnPrev = document.querySelector('.bbb');
     const btnNext = document.querySelector('.next');
     const slideOne = document.querySelector('.slide-one');
     const slideTwo = document.querySelector('.slide-two');
